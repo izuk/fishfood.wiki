@@ -18,4 +18,9 @@ Parts list (~ $20):
 * Food pellets fit in LEGO pieces.
 * Server sends "fwd" command to ESP8266 via crontab+curl.
 
+To build/upload:
+
+* `platformio run`
+* `platformio run --target upload`
+
 https://photos.app.goo.gl/qbVrROY13MC14Qdu1
